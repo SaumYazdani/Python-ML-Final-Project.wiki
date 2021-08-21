@@ -1,4 +1,4 @@
-**Team Members: **
+**Team Members:**
 Saum Yazdani (Team Leader), Marcus Wong, Connor Bensyl
 
 **Objective:**
