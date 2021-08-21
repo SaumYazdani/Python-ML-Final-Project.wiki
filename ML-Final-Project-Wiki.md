@@ -30,7 +30,7 @@ After running the program with Tesla's stock (TSLA), we get the following output
 
 ![op11](https://github.com/SaumYazdani/Python-ML-Final-Project/blob/main/screenshots/p3.PNG)
 
-Our chart showing all the results of our predictive models.
+Our chart showing all the results of our predictive models. The blue and cyan lines show the data that our API provided (the real data). The cyan line distinguishes the area where our machine learning actually took place.
 
 ![op12](https://github.com/SaumYazdani/Python-ML-Final-Project/blob/main/screenshots/p4.PNG)
 
